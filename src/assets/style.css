@@ -1,0 +1,32 @@
+.contact-card {
+    display: grid;
+    grid-template-columns: 60px 1fr auto;
+    gap: 1rem;
+    align-items: center;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.group-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.color-dot {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+}
+
+.actions-row {
+    display: flex;
+    gap: 0.5rem;
+}

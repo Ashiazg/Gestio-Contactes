@@ -1,0 +1,70 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Anna",
+      "surname": "Garcia",
+      "phone": "+34600111222",
+      "email": "anna.garcia@example.com",
+      "groups": [
+        1,
+        3
+      ],
+      "favorite": false,
+      "createdAt": "2026-05-01",
+      "callHistory": [
+        {
+          "id": 1,
+          "type": "call",
+          "direction": "received",
+          "date": "2026-05-03T10:30:00",
+          "description": "Trucada rebuda"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Marc",
+      "surname": "Soler",
+      "phone": "+34600333444",
+      "email": "marc.soler@example.com",
+      "groups": [
+        2
+      ],
+      "favorite": false,
+      "createdAt": "2026-04-27",
+      "callHistory": [
+        {
+          "id": 2,
+          "type": "message",
+          "direction": "received",
+          "date": "2026-05-02T16:45:00",
+          "description": "Missatge rebut"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "Personal",
+      "color": "#3498db"
+    },
+    {
+      "id": "2",
+      "name": "Treball",
+      "color": "#2ecc71"
+    },
+    {
+      "id": "3",
+      "name": "Família",
+      "color": "#b223e7"
+    },
+    {
+      "name": "Amics",
+      "color": "#a0db33",
+      "id": "SVFyS2ior4M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

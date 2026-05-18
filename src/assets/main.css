@@ -1,0 +1,149 @@
+@import './base.css';
+
+/* Custom Design System Brand Colors: Modern Indigo Palette */
+:root {
+  --primary-color: #5e5df0;
+  --primary-hover: #4b4ae0;
+  --primary-soft: rgba(94, 93, 240, 0.08);
+  
+  --success-color: #10b981; /* Emerald Green */
+  --success-hover: #059669;
+  
+  --danger-color: #f43f5e; /* Rose Red */
+  --danger-hover: #e11d48;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f4f6f9 !important; /* Soft premium background color */
+  color: #333333;
+}
+
+#app {
+  width: 100%;
+}
+
+/* Modern and clean design system overrides on top of Bootstrap */
+.card {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04) !important;
+}
+
+.btn {
+  border-radius: 8px !important;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600 !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.form-control, .form-select {
+  border-radius: 8px !important;
+  border: 1px solid #dee2e6;
+  padding: 0.6rem 0.9rem;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 3px var(--primary-soft) !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Custom Overrides for Primary elements */
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+/* Custom Softer and Cuter Buttons with smooth shadows and micro-lifting */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 6px rgba(94, 93, 240, 0.15) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 12px rgba(94, 93, 240, 0.25) !important;
+}
+
+.btn-success {
+  background-color: var(--success-color) !important;
+  border-color: var(--success-color) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 6px rgba(16, 185, 129, 0.15) !important;
+}
+
+.btn-success:hover {
+  background-color: var(--success-hover) !important;
+  border-color: var(--success-hover) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 12px rgba(16, 185, 129, 0.25) !important;
+}
+
+.btn-danger {
+  background-color: var(--danger-color) !important;
+  border-color: var(--danger-color) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 6px rgba(244, 63, 94, 0.15) !important;
+}
+
+.btn-danger:hover {
+  background-color: var(--danger-hover) !important;
+  border-color: var(--danger-hover) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 12px rgba(244, 63, 94, 0.25) !important;
+}
+
+.btn-outline-secondary {
+  border-color: #d1d5db !important;
+  color: #4b5563 !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f3f4f6 !important;
+  color: #1f2937 !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Contact Cards CSS animations */
+.contact-card-bs {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+}
+
+.contact-card-bs:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Clean avatars */
+.avatar {
+  background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%) !important;
+  color: var(--primary-color) !important;
+  font-weight: 700;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.03);
+}
+
+/* Reset default Vue Vite centering grid that broke Bootstrap on desktop */
+@media (min-width: 1024px) {
+  body {
+    display: block !important;
+  }
+  
+  #app {
+    display: block !important;
+    padding: 0 !important;
+  }
+}
